@@ -215,7 +215,7 @@ RETURN
 | Workforce Composition | Male and female split |
 | Department-wise Workforce Summary | Headcount, attrition rate, share and experience per department |
 
-`📸 [ADD SCREENSHOT LINK: Workforce Overview]`
+![Workforce Overview](Screenshots/Workforce-overview-dashboard.png)
 
 ### 2️⃣ Attrition and Retention
 - **KPIs:** Total Attrition Employees, Attrition Rate, Retained Rate %, Avg Exit Tenure
@@ -231,7 +231,7 @@ RETURN
 | High-Risk Employee Segment Analysis | Treemap of exits by department |
 | Attrition Detail by Department | Exits, attrition rate and exit tenure per department |
 
-`📸 [ADD SCREENSHOT LINK: Attrition and Retention]`
+![Attrition and Retention](Screenshots/Attrition-retention-analysis.png)
 
 ### 3️⃣ Compensation and Salary
 - **KPIs:** Total Payroll, Average, Highest and Median Salary, Employees Covered
@@ -247,7 +247,7 @@ RETURN
 | Avg Salary by Gender | Compares male and female average pay |
 | Compensation Summary | Payroll and salary range by department and job level |
 
-`📸 [ADD SCREENSHOT LINK: Compensation and Salary]`
+![Compensation and Salary](Screenshots/Compensation-salary-analysis.png)
 
 ### 4️⃣ Performance and Promotion
 - **KPIs:** Avg Performance Rating, Promotion Rate, High Performers, Training Completion Rate
@@ -262,7 +262,7 @@ RETURN
 | Training Completion Analysis | Completed and not completed training |
 | Performance and Promotion Summary | Ratings, promotions, training and high performers per department |
 
-`📸 [ADD SCREENSHOT LINK: Performance and Promotion]`
+![Performance and Promotion](Screenshots/Performance-promotion-analytics.png)
 
 ### 5️⃣ Executive HR Summary
 - **KPIs:** Total Employees, Attrition Rate, Average Salary, Promotion Rate, High Performers
@@ -275,7 +275,7 @@ RETURN
 | Employee Distribution by Location | Headcount city-wise |
 | Department Health Scorecard | Attrition, salary, rating, promotion, training and Health Score |
 
-`📸 [ADD SCREENSHOT LINK: Executive HR Summary]`
+![Executive HR Summary](Screenshots/Executive-HR-summary-dashboard.png)
 
 ---
 
