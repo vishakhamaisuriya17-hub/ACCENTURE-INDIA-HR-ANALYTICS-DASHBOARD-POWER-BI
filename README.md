@@ -27,8 +27,9 @@ A five-page interactive Power BI report on workforce, attrition, compensation, p
     - [Performance and Promotion](#4️⃣-performance-and-promotion)
     - [Executive HR Summary](#5️⃣-executive-hr-summary)
 7. [Insights and Recommendations](#-insights-and-recommendations)
-8. [How to Open and Use](#-how-to-open-and-use)
-9. [Tools and Contact](#-tools-and-contact)
+8. [Project Structure](#-project-structure)
+9. [How to Open and Use](#-how-to-open-and-use)
+10. [Tools and Contact](#-tools-and-contact)
 
 ---
 
@@ -300,6 +301,33 @@ RETURN
 
 ---
 
+## 📁 Project Structure
+
+```
+├── README.md
+├── Accunture_India_Workforce_Overview_project.pbix
+├── All Csv Files/
+│   ├── DimDate.csv
+│   ├── DimDepartment.csv
+│   ├── DimEmployee.csv
+│   ├── DimJobLevel.csv
+│   ├── DimLocation.csv
+│   ├── FactAttrition.csv
+│   ├── FactCompensation.csv
+│   ├── FactPerformance.csv
+│   ├── FactRecruitment.csv
+│   ├── FactTraining.csv
+│   └── FactWorkforce.csv
+└── Screenshots/
+    ├── Workforce-overview-dashboard.png
+    ├── Attrition-retention-analysis.png
+    ├── Compensation-salary-analysis.png
+    ├── Performance-promotion-analytics.png
+    └── Executive-HR-summary-dashboard.png
+```
+
+---
+
 ## 🚀 How to Open and Use
 
 1. Install **Power BI Desktop** (Windows).
@@ -315,7 +343,7 @@ RETURN
 
 ## 🛠️ Tools and Contact
 
-**Tools:** 📊 Power BI Desktop · 🧮 DAX · 📄 CSV
+**Tools:** 📊 Power BI Desktop · 🧮 DAX · 🧹 Power Query · 📄 CSV
 
 **Author:** Vishakha Maisuriya
 
