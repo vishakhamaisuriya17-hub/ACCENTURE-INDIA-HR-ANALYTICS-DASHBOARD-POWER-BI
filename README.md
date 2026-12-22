@@ -83,8 +83,6 @@ The only transformation done in **Power Query** was setting the **data type** of
 
 The model has dimension tables for date, department, employee, job level and location, linked to fact tables.
 
-`📸 [ADD SCREENSHOT LINK: Data model]`
-
 | From table | To table | Key column | Cardinality | Filter direction | Active |
 |---|---|---|---|---|---|
 | `DimEmployee` | `DimDepartment` | DepartmentID | Many to one | Single | ✅ |
