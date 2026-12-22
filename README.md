@@ -1,4 +1,11 @@
-# 📊 Accenture India – HR Analytics Dashboard (Power BI)
+# 📊 ACCENTURE INDIA – HR ANALYTICS DASHBOARD | POWER BI
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![CSV](https://img.shields.io/badge/CSV-6C757D?style=for-the-badge)
+
+📊 **Dashboard** · 👥 **Workforce** · 🚪 **Attrition** · 💰 **Salary** · 🏆 **Performance** · 🩺 **HR Health**
 
 A five-page interactive Power BI report on workforce, attrition, compensation, performance and overall HR health. The report shows data as on **31 Dec 2025**.
 
@@ -12,7 +19,13 @@ A five-page interactive Power BI report on workforce, attrition, compensation, p
 3. [Data Cleaning and Transformation](#-data-cleaning-and-transformation)
 4. [Data Model](#-data-model)
 5. [Key DAX Measures](#-key-dax-measures)
+    - [All Measures (33)](#-all-measures-33)
 6. [Dashboard Pages](#-dashboard-pages)
+    - [Workforce Overview](#1️⃣-workforce-overview)
+    - [Attrition and Retention](#2️⃣-attrition-and-retention)
+    - [Compensation and Salary](#3️⃣-compensation-and-salary)
+    - [Performance and Promotion](#4️⃣-performance-and-promotion)
+    - [Executive HR Summary](#5️⃣-executive-hr-summary)
 7. [Insights and Recommendations](#-insights-and-recommendations)
 8. [How to Open and Use](#-how-to-open-and-use)
 9. [Tools and Contact](#-tools-and-contact)
